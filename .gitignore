@@ -1,0 +1,27 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+api/.pytest_cache/
+api/.mypy_cache/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Artefacts : par défaut on N'ENVOIE PAS les modèles
+api/artefacts/*
+!api/artefacts/features.json
+!api/artefacts/README.md
+
+# Data : on garde le fichier de démo nécessaire à l'API
+api/data/*
+!api/data/application_test.csv
+!api/data/README.md
